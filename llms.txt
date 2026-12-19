@@ -27,8 +27,9 @@ Profiles: LinkedIn https://www.linkedin.com/company/keel-advisory-ae/ · Instagr
 - [UAE VAT Cash Payment Limit from 2027: AED 100,000 Rule Explained](https://keeladvisory.ae/insights/uae-vat-cash-payment-limit-2027/): From 1 January 2027, input VAT on supplies paid in cash is limited to AED 100,000 per supply and AED 1M a year. What it means and what to change now.
 - [Old UAE VAT Credits Expire 31 December 2026: Claim Before You Lose Them](https://keeladvisory.ae/insights/uae-vat-credit-refund-deadline-2026/): UAE VAT credit balances older than five years can still be claimed, but only until 31 December 2026. Who is affected, what to check, and how to claim.
 - [UAE Year-End Closing Checklist 2026 for SMEs: Tax Dates & Steps](https://keeladvisory.ae/insights/uae-year-end-checklist-2026/): Closing your books on 31 December 2026? A practical UAE year-end checklist covering accounts, VAT, Corporate Tax, cash payment rules and e-invoicing.
+- [All guides](https://keeladvisory.ae/insights/): index of every Keel guide for UAE business owners
 
 ## Optional
 
-- [Home page](https://keeladvisory.ae/): overview, plans and contact form
+- [Home page](https://keeladvisory.ae/): overview, services and contact form
 - [Privacy policy](https://keeladvisory.ae/privacy/)
