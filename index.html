@@ -811,7 +811,7 @@ select { appearance: none; cursor: pointer; padding-right: 40px; }
 </script><script>
 (function(){
   var sel=document.getElementById('service'); if(!sel) return;
-  var map={accounting:'Accounting & reporting',tax:'UAE tax support',management:'Financial management',controls:'Controls & audit readiness',systems:'Systems & automation',cfo:'Fractional & interim finance support',foundation:'Foundation plan',control:'Control plan',forward:'Forward plan / fractional CFO'};
+  var map={accounting:'Accounting & reporting',tax:'UAE tax support',management:'Financial management',controls:'Controls & audit readiness',systems:'Systems & automation',cfo:'Fractional & interim finance support'};
   function apply(href){ try{ var k=new URL(href,location.href).searchParams.get('service'); if(k&&map[k]) sel.value=map[k]; }catch(e){} }
   apply(location.href);
   document.addEventListener('click',function(e){ var a=e.target.closest&&e.target.closest('a[href*="service="]'); if(a) apply(a.href); });
