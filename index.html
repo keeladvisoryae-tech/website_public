@@ -784,6 +784,9 @@ select { appearance: none; cursor: pointer; padding-right: 40px; }
 .founder-contact { display: flex; flex-wrap: wrap; gap: 4px 20px; font-size: 0.9rem; margin: 18px 0 0; }
 @media (max-width: 1100px) { .products { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 600px) { .products { grid-template-columns: 1fr; } }
+.section-heading { display: block; }
+.section-heading > p:not(.eyebrow) { max-width: 620px; margin: 18px 0 0; }
+.section-heading > .eyebrow { max-width: none; color: var(--green); font-size: 0.78rem; margin: 0 0 14px; }
 </style><script async src="https://www.googletagmanager.com/gtag/js?id=G-V5DQ18VBJY"></script><script id="keel-ga">window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-V5DQ18VBJY",{allow_google_signals:false,allow_ad_personalization_signals:false});</script><script id="keel-track">document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href]");if(!a)return;var h=a.getAttribute("href"),n=/^https:\/\/wa\.me\//.test(h)?"whatsapp_click":/^tel:/.test(h)?"phone_click":/^mailto:/.test(h)?"email_click":"";if(n)gtag("event",n);});</script><style id="keel-insights">.insight-grid{display:grid;grid-template-columns:1.25fr 1fr 0.9fr;gap:24px;align-items:stretch}
 .insight-card{position:relative;display:flex;flex-direction:column;background:#fffdf8;border:1px solid var(--line);padding:32px 30px 26px;transition:transform .2s,box-shadow .2s,border-color .2s;color:var(--ink)}
 .insight-card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(18,59,48,.09);border-color:var(--bronze)}
